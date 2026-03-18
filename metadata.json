@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Sanwanay Network",
+  "description": "Sistem Monitoring \u0026 Ticketing Terpadu Sanwanay Network - Putra Jambu Karya",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
